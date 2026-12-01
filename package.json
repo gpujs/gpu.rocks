@@ -21,7 +21,7 @@
     "react-dom": "^19.2.8",
     "react-github-btn": "^1.2.0",
     "react-materialize": "^3.5.9",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.1",
     "react-syntax-highlighter": "^15.6.1"
   },
   "scripts": {
