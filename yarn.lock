@@ -1720,10 +1720,10 @@ gpu-mock.js@^1.4.1:
   resolved "https://registry.yarnpkg.com/gpu-mock.js/-/gpu-mock.js-1.4.1.tgz#390f9d22667f9e3e73416d4e1f3f1261d0906a0a"
   integrity sha512-LhCznlFsadwIJCYysx9OJZ4TXluvnKyBHZXt0F3Dbh5ENWbZsCm7TIyrOY2Dh/4DvaOfK67rAmDLYHFqBZ6B1Q==
 
-gpu.js@^2.24.1:
-  version "2.24.1"
-  resolved "https://registry.yarnpkg.com/gpu.js/-/gpu.js-2.24.1.tgz#2dd08000637dafe5eab436d1bdb93a6f75033701"
-  integrity sha512-wlNpIvOmrIKoCAfjGPpzjQGyA3LVMXyyJmUxKsck6G5aGcsE9+wWi0GkP7wCHpcqmfAEg+KC2KUZNRP5SbNbxQ==
+gpu.js@^2.24.2:
+  version "2.24.2"
+  resolved "https://registry.yarnpkg.com/gpu.js/-/gpu.js-2.24.2.tgz#0b6521c63dfe6aa22c8e2badc7e167fa778c39cd"
+  integrity sha512-YHCsWre4WozRdAsf9w/dbizk44CvVzY9asAPEbuGXoFAXqPtbcJaJ4OharjheK6v8fcg93RJmWT+NmxFi7wIDQ==
   dependencies:
     acorn "8.14.0"
     gpu-mock.js "^1.4.1"
